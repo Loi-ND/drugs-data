@@ -207,7 +207,7 @@ def crawl_all():
 
         # 3️⃣ Lưu links vào file txt
         file_name = sanitize_name(cat_name) + ".txt"
-        file_path = os.path.join("data", file_name)
+        file_path = os.path.join("data/urls", file_name)
         
         # Lưu từng link vào file, mỗi link một dòng
         with open(file_path, "w", encoding="utf-8") as f:
